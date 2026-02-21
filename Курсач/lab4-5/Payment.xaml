@@ -1,0 +1,139 @@
+﻿<Page x:Class="lab4_5.Payment"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:lab4_5"
+      mc:Ignorable="d" 
+      Title="Payment">
+    <Viewbox Stretch="Uniform">
+        <Grid Background="White" Height="741" Width="501">
+
+            <!-- Заголовок -->
+            <!-- В секции Payment method вместо TextBlock-ов -->
+            <StackPanel Orientation="Horizontal" Margin="14,139,10,0" VerticalAlignment="Top" Height="84" >
+                <!-- Кнопка «Credit Card» -->
+                <Button x:Name="CreditCardButton" Tag="CreditCard" Click="PaymentMethod_Click"
+            Width="454" Height="52" BorderThickness="2" BorderBrush="Transparent">
+                    <Button.Background>
+                        <ImageBrush ImageSource="/icons8-лицевая-сторона-банковской-карты-64.png" Stretch="Uniform"/>
+                    </Button.Background>
+                </Button>
+
+                <!-- Кнопка «Cash» -->
+
+                <!-- Кнопка «PayPal» -->
+            </StackPanel>
+
+
+            <!-- Метка раздела -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="168,107,0,0"
+                       TextWrapping="Wrap"
+                       Text="Payment method"
+                       VerticalAlignment="Top"
+                       FontSize="20"/>
+
+            <!-- Cardholder Name -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="24,238,0,0"
+                       TextWrapping="Wrap"
+                       Text="Cardholder Name"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Center"
+                     x:Name="CardholderNameTextBox"
+                     Margin="0,270,0,0"
+                     VerticalAlignment="Top"
+                     Width="456" Height="36"
+                     Background="#FF80F96F"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- Card Number -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="24,339,0,0"
+                       TextWrapping="Wrap"
+                       Text="Card Number"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Center"
+                     x:Name="CardNumberTextBox"
+                     Margin="0,375,0,0"
+                     VerticalAlignment="Top"
+                     Width="456" Height="36"
+                     Background="#FF80F96F"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- Expiration Date -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="24,451,0,0"
+                       TextWrapping="Wrap"
+                       Text="Expiration Date"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Left"
+                     x:Name="ExpirationDateTextBox"
+                     Margin="24,484,0,0"
+                     VerticalAlignment="Top"
+                     Width="211" Height="52"
+                     Background="#FF4AE634"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- CVV -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="270,451,0,0"
+                       TextWrapping="Wrap"
+                       Text="CVV"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Left"
+                     x:Name="CVVTextBox"
+                     Margin="270,484,0,0"
+                     VerticalAlignment="Top"
+                     Width="209" Height="52"
+                     Background="#FF4AE634"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- Postal Code -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="24,551,0,0"
+                       TextWrapping="Wrap"
+                       Text="Postal Code"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Left"
+                     x:Name="PostalCodeTextBox"
+                     Margin="24,584,0,0"
+                     VerticalAlignment="Top"
+                     Width="210" Height="52"
+                     Background="#FF4AE634"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- Country -->
+            <TextBlock HorizontalAlignment="Left"
+                       Margin="270,551,0,0"
+                       TextWrapping="Wrap"
+                       Text="Country"
+                       VerticalAlignment="Top"/>
+            <TextBox HorizontalAlignment="Left"
+                     x:Name="CountryTextBox"
+                     Margin="270,584,0,0"
+                     VerticalAlignment="Top"
+                     Width="211" Height="52"
+                     Background="#FF4AE634"
+                     BorderBrush="{x:Null}"/>
+
+            <!-- Кнопки действий -->
+            <Button Content="Cancel"
+                    HorizontalAlignment="Left"
+                    Margin="24,678,0,0"
+                    VerticalAlignment="Top"
+                    Width="211" Height="38"
+                    Padding="0"
+                    Template="{DynamicResource ButtonRadius20}"
+                    Click="Button_Click"/>
+            <Button Content="Confirm"
+                    HorizontalAlignment="Left"
+                    Margin="270,678,0,0"
+                    VerticalAlignment="Top"
+                    Width="211" Height="38"
+                    Padding="0"
+                    Template="{DynamicResource ButtonRadius20}" Click="ConfirmButton_Click"/>
+        </Grid>
+    </Viewbox>
+</Page>

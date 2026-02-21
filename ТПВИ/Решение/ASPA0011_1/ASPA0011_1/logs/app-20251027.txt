@@ -1,0 +1,129 @@
+2025-10-27 18:56:11.577 +03:00 [INF] Application starting up
+2025-10-27 18:56:37.725 +03:00 [VRB] GET /api/channels called
+2025-10-27 18:56:37.730 +03:00 [VRB] Getting all channels
+2025-10-27 18:56:37.732 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 18:56:37.737 +03:00 [DBG] No channels found, returning 204
+2025-10-27 18:56:50.218 +03:00 [VRB] POST /api/channels called with name string
+2025-10-27 18:56:50.219 +03:00 [VRB] Creating channel with name string and capacity 0
+2025-10-27 18:56:50.369 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'capacity')
+   at System.Threading.Channels.BoundedChannelOptions..ctor(Int32 capacity)
+   at ASPA0011_1.Services.ChannelWrapper..ctor(Guid id, String name, Int32 capacity) in D:\Учеба\5sem\OS\ASPA11\ASPA0011_1\Services\ChannelService.cs:line 248
+   at ASPA0011_1.Services.ChannelService.CreateChannelAsync(CreateChannelRequest request) in D:\Учеба\5sem\OS\ASPA11\ASPA0011_1\Services\ChannelService.cs:line 65
+   at ASPA0011_1.Controllers.ChannelsController.CreateChannel(CreateChannelRequest request) in D:\Учеба\5sem\OS\ASPA11\ASPA0011_1\Controllers\ChannelsController.cs:line 59
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-10-27 18:57:07.362 +03:00 [VRB] POST /api/channels called with name Mod
+2025-10-27 18:57:07.362 +03:00 [VRB] Creating channel with name Mod and capacity 1
+2025-10-27 18:57:07.365 +03:00 [INF] Created channel "93b6736d-af8c-427a-a6f2-de11b4a0030c" with name Mod
+2025-10-27 18:57:07.374 +03:00 [DBG] Created channel "93b6736d-af8c-427a-a6f2-de11b4a0030c", returning 201
+2025-10-27 19:03:34.266 +03:00 [INF] Application starting up
+2025-10-27 19:04:23.916 +03:00 [VRB] POST /api/channels called with name TestChannel1
+2025-10-27 19:04:23.931 +03:00 [VRB] Creating channel with name TestChannel1 and capacity 5
+2025-10-27 19:04:23.935 +03:00 [INF] Created channel "6454ec12-98c2-48d6-8531-52f9ce81b252" with name TestChannel1
+2025-10-27 19:04:23.945 +03:00 [DBG] Created channel "6454ec12-98c2-48d6-8531-52f9ce81b252", returning 201
+2025-10-27 19:04:42.253 +03:00 [VRB] GET /api/channels called
+2025-10-27 19:04:42.253 +03:00 [VRB] Getting all channels
+2025-10-27 19:04:42.255 +03:00 [DBG] Retrieved 1 channels
+2025-10-27 19:04:42.258 +03:00 [DBG] Returning 1 channels
+2025-10-27 19:06:11.282 +03:00 [VRB] POST /api/queue called with operation enqueue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:11.285 +03:00 [VRB] Executing queue operation enqueue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:11.288 +03:00 [DBG] Enqueued data to channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:11.293 +03:00 [DBG] Queue operation enqueue completed successfully
+2025-10-27 19:06:52.264 +03:00 [VRB] POST /api/queue called with operation dequeue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:52.264 +03:00 [VRB] Executing queue operation dequeue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:52.265 +03:00 [DBG] Dequeued data from channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:06:52.269 +03:00 [DBG] Queue operation dequeue completed successfully
+2025-10-27 19:07:26.853 +03:00 [VRB] POST /api/queue called with operation peek on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:07:26.858 +03:00 [VRB] Executing queue operation peek on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:01.040 +03:00 [VRB] POST /api/queue called with operation enqueue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:01.043 +03:00 [VRB] Executing queue operation enqueue on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:01.044 +03:00 [DBG] Enqueued data to channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:01.053 +03:00 [DBG] Queue operation enqueue completed successfully
+2025-10-27 19:09:01.057 +03:00 [DBG] Peeked data from channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:01.064 +03:00 [DBG] Queue operation peek completed successfully
+2025-10-27 19:09:25.621 +03:00 [VRB] POST /api/queue called with operation peek on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:25.622 +03:00 [VRB] Executing queue operation peek on channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:25.629 +03:00 [DBG] Peeked data from channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:09:25.636 +03:00 [DBG] Queue operation peek completed successfully
+2025-10-27 19:10:36.187 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:10:36.188 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:10:36.189 +03:00 [INF] Channel "6454ec12-98c2-48d6-8531-52f9ce81b252" closed
+2025-10-27 19:10:36.191 +03:00 [VRB] Getting all channels
+2025-10-27 19:10:36.191 +03:00 [DBG] Retrieved 1 channels
+2025-10-27 19:10:36.196 +03:00 [DBG] Changed channel status, returning 1 channels
+2025-10-27 19:11:34.307 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:11:34.311 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:11:34.313 +03:00 [WRN] Attempting to close already closed channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:11:34.325 +03:00 [VRB] Getting all channels
+2025-10-27 19:11:34.325 +03:00 [DBG] Retrieved 1 channels
+2025-10-27 19:11:34.327 +03:00 [DBG] Changed channel status, returning 1 channels
+2025-10-27 19:11:54.891 +03:00 [VRB] PUT /api/channels called with command open
+2025-10-27 19:11:54.891 +03:00 [VRB] Changing channel status with command open
+2025-10-27 19:11:54.891 +03:00 [INF] Channel "6454ec12-98c2-48d6-8531-52f9ce81b252" opened
+2025-10-27 19:11:54.896 +03:00 [VRB] Getting all channels
+2025-10-27 19:11:54.896 +03:00 [DBG] Retrieved 1 channels
+2025-10-27 19:11:54.899 +03:00 [DBG] Changed channel status, returning 1 channels
+2025-10-27 19:12:00.533 +03:00 [VRB] DELETE /api/channels called
+2025-10-27 19:12:00.534 +03:00 [VRB] Deleting channels
+2025-10-27 19:12:00.535 +03:00 [INF] Deleted channel "6454ec12-98c2-48d6-8531-52f9ce81b252"
+2025-10-27 19:12:00.537 +03:00 [VRB] Getting all channels
+2025-10-27 19:12:00.537 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:12:00.539 +03:00 [DBG] Deleted channels, returning 0 remaining channels
+2025-10-27 19:12:06.703 +03:00 [VRB] PUT /api/channels called with command open
+2025-10-27 19:12:06.704 +03:00 [VRB] Changing channel status with command open
+2025-10-27 19:12:06.704 +03:00 [VRB] Getting all channels
+2025-10-27 19:12:06.704 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:12:06.707 +03:00 [DBG] Changed channel status, returning 0 channels
+2025-10-27 19:12:23.152 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:12:23.152 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:12:23.152 +03:00 [VRB] Getting all channels
+2025-10-27 19:12:23.152 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:12:23.156 +03:00 [DBG] Changed channel status, returning 0 channels
+2025-10-27 19:13:01.582 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:13:01.582 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:13:01.582 +03:00 [VRB] Getting all channels
+2025-10-27 19:13:01.582 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:13:01.591 +03:00 [DBG] Changed channel status, returning 0 channels
+2025-10-27 19:13:05.615 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:13:05.615 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:13:05.615 +03:00 [VRB] Getting all channels
+2025-10-27 19:13:05.615 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:13:05.619 +03:00 [DBG] Changed channel status, returning 0 channels
+2025-10-27 19:13:05.839 +03:00 [VRB] PUT /api/channels called with command close
+2025-10-27 19:13:05.839 +03:00 [VRB] Changing channel status with command close
+2025-10-27 19:13:05.839 +03:00 [VRB] Getting all channels
+2025-10-27 19:13:05.839 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:13:05.850 +03:00 [DBG] Changed channel status, returning 0 channels
+2025-10-27 19:13:09.299 +03:00 [VRB] DELETE /api/channels called
+2025-10-27 19:13:09.300 +03:00 [VRB] Deleting channels
+2025-10-27 19:13:09.302 +03:00 [ERR] Channel "6454ec12-98c2-48d6-8531-52f9ce81b252" not found for deletion
+2025-10-27 19:13:09.308 +03:00 [VRB] Getting all channels
+2025-10-27 19:13:09.308 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:13:09.310 +03:00 [DBG] Deleted channels, returning 0 remaining channels
+2025-10-27 19:13:20.553 +03:00 [VRB] DELETE /api/channels called
+2025-10-27 19:13:20.554 +03:00 [VRB] Deleting channels
+2025-10-27 19:13:20.554 +03:00 [ERR] Channel "6454ec12-98c2-48d6-8531-52f9ce81b252" not found for deletion
+2025-10-27 19:13:20.562 +03:00 [VRB] Getting all channels
+2025-10-27 19:13:20.562 +03:00 [DBG] Retrieved 0 channels
+2025-10-27 19:13:20.565 +03:00 [DBG] Deleted channels, returning 0 remaining channels
+2025-10-27 22:56:39.891 +03:00 [INF] Application starting up
+2025-10-27 22:57:41.384 +03:00 [INF] Application starting up
+2025-10-27 22:57:54.975 +03:00 [VRB] POST /api/channels called with name chanel
+2025-10-27 22:57:54.981 +03:00 [VRB] Creating channel with name chanel and capacity 2
+2025-10-27 22:57:54.984 +03:00 [INF] Created channel "85581947-3d1f-44a9-bd1d-8d36bf423d42" with name chanel
+2025-10-27 22:57:54.989 +03:00 [DBG] Created channel "85581947-3d1f-44a9-bd1d-8d36bf423d42", returning 201
+2025-10-27 22:58:06.032 +03:00 [INF] Application starting up

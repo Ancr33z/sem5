@@ -1,0 +1,6 @@
+{
+    "id": 101,
+    "username": "lab_user",
+    "status": "Active",
+    "data_source": "users.json"
+}

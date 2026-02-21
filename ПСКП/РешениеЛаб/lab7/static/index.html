@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа 07</title>
+    <link rel="stylesheet" href="/css/styles.css"> 
+</head>
+<body>
+    <div class="container">
+        <h1>Демонстрация работы сервера 07-01</h1>
+
+        <section>
+            <h2>Изображение</h2>
+            <img src="http://localhost:3000/images/Smelov.jpg" alt="Test Image">
+        </section>
+
+        <section>
+            <h2>Видео (Video)</h2>
+            <video controls>
+                <source src="http://localhost:3000/media/Welcome.Search.mp4" type="video/mp4">
+                Ваш браузер не поддерживает видео-тег.
+            </video>
+        </section>
+
+        <section>
+            <h2>Ссылка для скачивания</h2>
+            <p><a href="http://localhost:3000/documents/lab07.docx" download>Скачать документ DOCX</a></p>
+        </section>
+
+        <section>
+            <h2>Данные JSON и XML (Fetch)</h2>
+            <div id="json-output"></div>
+            <div id="xml-output"></div>
+        </section>
+    </div>
+
+    <script src="./js/script.js"></script>
+
+    <script>
+        fetch('/data/users.json')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then(data => {
+                const jsonOutput = document.getElementById('json-output');
+                jsonOutput.innerHTML = '<h3>JSON Data:</h3><pre>' + JSON.stringify(data, null, 2) + '</pre>';
+            })
+            .catch(error => console.error('Error fetching JSON:', error));
+
+        fetch('/data/config.xml')
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+                return response.text();
+            })
+            .then(xmlText => {
+                const xmlOutput = document.getElementById('xml-output');
+                xmlOutput.innerHTML = '<h3>XML Data:</h3><pre>' + xmlText.replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</pre>';
+            })
+            .catch(error => console.error('Error fetching XML:', error));
+        
+    </script>
+</body>
+</html>

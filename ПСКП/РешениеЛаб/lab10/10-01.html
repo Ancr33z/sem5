@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>10-01</title>
+</head>
+<body>
+    <h1>10-01</h1>
+    <button onclick="startWS()">startWS</button>
+    <div id="messages"></div>
+
+    <script>
+        let n = 0;
+        let socket;
+
+        function startWS() {
+            // Подключение к серверу WS
+            socket = new WebSocket('ws://localhost:4000');
+
+            // Обработчики
+            socket.onopen = () => {
+                console.log('Соединение открыто');
+            
+                const interval = setInterval(() => {
+                    socket.send(`10-01-client: ${++n}`);
+                }, 3000);
+
+                setTimeout(() => {
+                    clearInterval(interval);
+                    socket.close();
+                }, 25000);
+            };
+            socket.onmessage = (event) => {
+                console.log('Пришло от сервера:', event.data);
+                const msgDiv = document.getElementById('messages');
+                msgDiv.innerHTML += `<div>${event.data}</div>`;
+            };
+
+            socket.onclose = (e) => console.log('Соединение закрыто');
+            socket.onerror = (e) => console.error('Ошибка:', e.message);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Пример бургера",
+    "description": "Описание бургера",
+    "price": 15.99,
+    "imagepath": "/images/burger.jpg",
+    "fulldescription": "Полное описание бургера",
+    "category": "Бургеры"
+  }
+]

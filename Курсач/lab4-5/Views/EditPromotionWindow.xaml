@@ -1,0 +1,51 @@
+﻿<Window x:Class="lab4_5.Views.EditPromotionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактировать акцию" Height="790" Width="452">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <Label Content="Промокод"/>
+            <TextBox x:Name="PromoCodeTextBox" IsReadOnly="True"/>
+
+            <Label Content="Описание"/>
+            <TextBox x:Name="DescriptionTextBox"/>
+
+            <Label Content="Тип скидки"/>
+            <ComboBox x:Name="DiscountTypeComboBox" >
+                <ComboBoxItem Content="percentage"/>
+                <ComboBoxItem Content="fixed_amount"/>
+                <ComboBoxItem Content="special_offer"/>
+            </ComboBox>
+
+            <Label Content="Значение скидки"/>
+            <TextBox x:Name="DiscountValueTextBox"/>
+
+            <Label Content="Спец. предложение"/>
+            <TextBox x:Name="SpecialApplicationTextBox"/>
+
+            <Label Content="Действует с"/>
+            <DatePicker x:Name="ValidFromDatePicker"/>
+
+            <Label Content="Действует до"/>
+            <DatePicker x:Name="ValidToDatePicker"/>
+
+            <Label Content="Лимит использований"/>
+            <TextBox x:Name="UsageLimitTextBox"/>
+
+            <Label Content="Мин. сумма заказа"/>
+            <TextBox x:Name="MinOrderAmountTextBox"/>
+
+            <CheckBox x:Name="ActiveCheckBox" Content="Активна"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,10,0,0">
+            <Button Content="Сохранить" Width="100" Margin="0,0,10,0" Click="SaveButton_Click" Height="49"/>
+            <Button Content="Отмена" Width="100" Click="CancelButton_Click" Height="48"/>
+        </StackPanel>
+    </Grid>
+</Window>

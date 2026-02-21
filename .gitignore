@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+
+# Logs
+server/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Build
+dist/
+build/
+
+# IDE
+.rar
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+*Debug/
+*Release/
+*x64/ 
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+.cache/
+
+*Assets/
+*metadata/
+*Library/
+
+*Программа/

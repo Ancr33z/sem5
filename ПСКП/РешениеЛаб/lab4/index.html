@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР 04</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <style>
+        body { padding: 20px; }
+        .form-group { margin-bottom: 10px; }
+        .result { margin-top: 15px; background-color: #f0f0f0; padding: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <h1>Лабораторная работа 04</h1>
+    
+    <h2>GET: Получить всех</h2>
+    <button class="btn btn-primary" onclick="Get()">GET</button>
+    <div id="get_result" class="result"></div>
+    <hr>
+
+    <h2>POST/PUT: Добавить или Изменить</h2>
+    <div class="form-group">
+        <label>Идентификатор (для PUT):</label>
+        <input type="number" class="form-control" id="ID" min="0">
+    </div>
+    <div class="form-group">
+        <label>ФИО:</label>
+        <input type="text" class="form-control" id="Name">
+    </div>
+    <div class="form-group">
+        <label>Дата рождения:</label>
+        <input type="date" class="form-control" id="BDay">
+    </div>
+    <button class="btn btn-success" onclick="Post()">POST (Добавить)</button>
+    <button class="btn btn-warning" onclick="Put()">PUT (Изменить)</button>
+    <div id="post_put_result" class="result"></div>
+    <hr>
+
+    <h2>DELETE: Удалить</h2>
+    <div class="form-group">
+        <label>Идентификатор для удаления:</label>
+        <input type="number" class="form-control" id="Delete_ID" min="1">
+    </div>
+    <button class="btn btn-danger" onclick="Delete()">DELETE (Удалить)</button>
+    <div id="delete_result" class="result"></div>
+
+    <script>
+        async function Get() {
+            console.log('GET');
+            let response = await fetch('http://localhost:5000/api/db', {
+                method: 'GET',
+                headers: {'Accept': 'application/json'}
+            });
+            let data = await response.json();
+            console.log(data);
+            
+            let resultDiv = document.getElementById('get_result');
+            resultDiv.innerHTML = '';
+            data.forEach(el => {
+                resultDiv.innerHTML += `${el.id}. ${el.name} - ${el.bday} <br>`;
+            });
+        }
+
+        // POST
+        async function Post() {
+            console.log('POST');
+            let name = document.getElementById('Name').value;
+            let bday = document.getElementById('BDay').value;
+
+            let response = await fetch('http://localhost:5000/api/db', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({ name: name, bday: bday }) 
+            });
+            let data = await response.json();
+            console.log('POST data', data);
+            document.getElementById('post_put_result').innerHTML = `Добавлено: ${JSON.stringify(data)}`;
+            Get();
+        }
+
+        // PUT
+        async function Put() {
+            console.log('PUT');
+            let id = document.getElementById('ID').value;
+            let name = document.getElementById('Name').value;
+            let bday = document.getElementById('BDay').value;
+
+            if (!id) {
+                document.getElementById('post_put_result').innerHTML = 'Ошибка: Для PUT нужен ID';
+                return;
+            }
+
+            let response = await fetch('http://localhost:5000/api/db', {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({ id: Number(id), name: name, bday: bday })
+            });
+            let data = await response.json();
+            console.log('PUT data', data);
+            document.getElementById('post_put_result').innerHTML = `Изменено: ${JSON.stringify(data)}`;
+            Get(); 
+        }
+
+        // DELETE
+        async function Delete() {
+            console.log('DELETE');
+            let id = document.getElementById('Delete_ID').value;
+
+            if (!id) {
+                document.getElementById('delete_result').innerHTML = 'Ошибка: Для DELETE нужен ID';
+                return;
+            }
+
+            let response = await fetch(`http://localhost:5000/api/db?id=${id}`, {
+                method: 'DELETE',
+                headers: {'Accept': 'application/json'}
+            });
+            let data = await response.json();
+            console.log('DELETE data', data);
+            document.getElementById('delete_result').innerHTML = `Удалено: ${JSON.stringify(data)}`;
+            Get(); 
+        }
+    </script>
+</body>
+</html>

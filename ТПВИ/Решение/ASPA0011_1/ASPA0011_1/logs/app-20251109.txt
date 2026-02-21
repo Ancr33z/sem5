@@ -1,0 +1,414 @@
+2025-11-09 21:14:07.462 +03:00 [INF] Application starting up
+2025-11-09 21:14:47.118 +03:00 [INF] Application starting up
+2025-11-09 21:14:47.817 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-09 21:15:22.762 +03:00 [INF] Application starting up
+2025-11-09 21:15:35.207 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:15:35.213 +03:00 [VRB] Getting all channels
+2025-11-09 21:15:35.217 +03:00 [DBG] Retrieved 0 channels
+2025-11-09 21:15:35.224 +03:00 [DBG] No channels found, returning 204
+2025-11-09 21:15:49.263 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:15:49.263 +03:00 [VRB] Getting all channels
+2025-11-09 21:15:49.264 +03:00 [DBG] Retrieved 0 channels
+2025-11-09 21:15:49.267 +03:00 [DBG] No channels found, returning 204
+2025-11-09 21:16:46.686 +03:00 [INF] Application starting up
+2025-11-09 21:18:48.618 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:18:48.624 +03:00 [VRB] Getting all channels
+2025-11-09 21:18:48.628 +03:00 [DBG] Retrieved 0 channels
+2025-11-09 21:18:48.631 +03:00 [DBG] No channels found, returning 204
+2025-11-09 21:27:18.116 +03:00 [VRB] POST /api/channels called with name name1
+2025-11-09 21:27:18.117 +03:00 [VRB] Creating channel with name name1 and capacity 100
+2025-11-09 21:27:18.119 +03:00 [INF] Created channel "4883c7f6-a026-4006-843a-6741b68669dd" with name name1
+2025-11-09 21:27:18.120 +03:00 [DBG] Created channel "4883c7f6-a026-4006-843a-6741b68669dd", returning 201
+2025-11-09 21:27:26.856 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:27:26.856 +03:00 [VRB] Getting all channels
+2025-11-09 21:27:26.857 +03:00 [DBG] Retrieved 1 channels
+2025-11-09 21:27:26.857 +03:00 [DBG] Returning 1 channels
+2025-11-09 21:28:40.138 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 21:28:40.138 +03:00 [VRB] Creating channel with name name2 and capacity 100
+2025-11-09 21:28:40.139 +03:00 [INF] Created channel "796b2aa2-e3ca-48fe-8526-d5a065d2239b" with name name2
+2025-11-09 21:28:40.139 +03:00 [DBG] Created channel "796b2aa2-e3ca-48fe-8526-d5a065d2239b", returning 201
+2025-11-09 21:28:44.641 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:28:44.641 +03:00 [VRB] Getting all channels
+2025-11-09 21:28:44.641 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:28:44.641 +03:00 [DBG] Returning 2 channels
+2025-11-09 21:28:55.463 +03:00 [VRB] GET /api/channels/"4883c7f6-a026-4006-843a-6741b68669dd" called
+2025-11-09 21:28:55.464 +03:00 [VRB] Getting channel "4883c7f6-a026-4006-843a-6741b68669dd"
+2025-11-09 21:28:55.466 +03:00 [DBG] Found channel "4883c7f6-a026-4006-843a-6741b68669dd" with status ACTIVE
+2025-11-09 21:28:55.466 +03:00 [DBG] Returning channel "4883c7f6-a026-4006-843a-6741b68669dd"
+2025-11-09 21:29:01.282 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:29:01.282 +03:00 [VRB] Getting all channels
+2025-11-09 21:29:01.282 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:29:01.283 +03:00 [DBG] Returning 2 channels
+2025-11-09 21:32:34.946 +03:00 [VRB] PUT /api/channels called with command close
+2025-11-09 21:32:34.949 +03:00 [VRB] Changing channel status with command close
+2025-11-09 21:32:34.966 +03:00 [INF] Channel "4883c7f6-a026-4006-843a-6741b68669dd" closed
+2025-11-09 21:32:34.966 +03:00 [INF] Channel "796b2aa2-e3ca-48fe-8526-d5a065d2239b" closed
+2025-11-09 21:32:34.966 +03:00 [VRB] Getting all channels
+2025-11-09 21:32:34.966 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:32:34.966 +03:00 [DBG] Changed channel status, returning 2 channels
+2025-11-09 21:36:09.689 +03:00 [INF] Application starting up
+2025-11-09 21:37:07.485 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 21:37:07.490 +03:00 [VRB] Creating channel with name name2 and capacity 100
+2025-11-09 21:37:07.494 +03:00 [INF] Created channel "067a2445-48d6-4a07-a5cc-b9c5c12d12cd" with name name2
+2025-11-09 21:37:07.495 +03:00 [DBG] Created channel "067a2445-48d6-4a07-a5cc-b9c5c12d12cd", returning 201
+2025-11-09 21:37:20.592 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:37:20.593 +03:00 [VRB] Getting all channels
+2025-11-09 21:37:20.596 +03:00 [DBG] Retrieved 1 channels
+2025-11-09 21:37:20.597 +03:00 [DBG] Returning 1 channels
+2025-11-09 21:42:16.641 +03:00 [INF] Application starting up
+2025-11-09 21:42:45.007 +03:00 [VRB] POST /api/channels called with name name1
+2025-11-09 21:42:45.012 +03:00 [VRB] Creating channel with name name1 and capacity 100
+2025-11-09 21:42:45.015 +03:00 [INF] Created channel "1e234a4a-3919-4cfb-af02-9409a94ea90f" with name name1
+2025-11-09 21:42:45.017 +03:00 [DBG] Created channel "1e234a4a-3919-4cfb-af02-9409a94ea90f", returning 201
+2025-11-09 21:42:49.734 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 21:42:49.735 +03:00 [VRB] Creating channel with name name2 and capacity 100
+2025-11-09 21:42:49.735 +03:00 [INF] Created channel "2bb8c7f0-9638-4396-9d57-88af185ca683" with name name2
+2025-11-09 21:42:49.735 +03:00 [DBG] Created channel "2bb8c7f0-9638-4396-9d57-88af185ca683", returning 201
+2025-11-09 21:43:02.958 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:43:02.960 +03:00 [VRB] Getting all channels
+2025-11-09 21:43:02.963 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:43:02.964 +03:00 [DBG] Returning 2 channels
+2025-11-09 21:45:26.349 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:45:26.349 +03:00 [VRB] Getting all channels
+2025-11-09 21:45:26.350 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:45:26.350 +03:00 [DBG] Returning 2 channels
+2025-11-09 21:45:41.685 +03:00 [VRB] PUT /api/channels called with command close
+2025-11-09 21:45:41.687 +03:00 [VRB] Changing channel status with command close
+2025-11-09 21:45:41.688 +03:00 [INF] Channel "2bb8c7f0-9638-4396-9d57-88af185ca683" closed
+2025-11-09 21:45:41.688 +03:00 [INF] Channel "1e234a4a-3919-4cfb-af02-9409a94ea90f" closed
+2025-11-09 21:45:41.688 +03:00 [VRB] Getting all channels
+2025-11-09 21:45:41.689 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:45:41.689 +03:00 [DBG] Changed channel status, returning 2 channels
+2025-11-09 21:46:22.802 +03:00 [VRB] PUT /api/channels called with command close
+2025-11-09 21:46:22.802 +03:00 [VRB] Changing channel status with command close
+2025-11-09 21:46:22.802 +03:00 [WRN] Attempting to close already closed channel "2bb8c7f0-9638-4396-9d57-88af185ca683"
+2025-11-09 21:46:22.826 +03:00 [WRN] Attempting to close already closed channel "1e234a4a-3919-4cfb-af02-9409a94ea90f"
+2025-11-09 21:46:22.829 +03:00 [VRB] Getting all channels
+2025-11-09 21:46:22.829 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:46:22.829 +03:00 [DBG] Changed channel status, returning 2 channels
+2025-11-09 21:46:42.382 +03:00 [VRB] PUT /api/channels called with command open
+2025-11-09 21:46:42.383 +03:00 [VRB] Changing channel status with command open
+2025-11-09 21:46:42.383 +03:00 [INF] Channel "2bb8c7f0-9638-4396-9d57-88af185ca683" opened
+2025-11-09 21:46:42.383 +03:00 [INF] Channel "1e234a4a-3919-4cfb-af02-9409a94ea90f" opened
+2025-11-09 21:46:42.383 +03:00 [VRB] Getting all channels
+2025-11-09 21:46:42.383 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:46:42.383 +03:00 [DBG] Changed channel status, returning 2 channels
+2025-11-09 21:47:18.527 +03:00 [VRB] DELETE /api/channels called
+2025-11-09 21:47:18.528 +03:00 [VRB] Deleting channels
+2025-11-09 21:47:18.528 +03:00 [VRB] Getting all channels
+2025-11-09 21:47:18.528 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:47:18.529 +03:00 [DBG] Deleted channels, returning 2 remaining channels
+2025-11-09 21:47:42.517 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:47:42.518 +03:00 [VRB] Getting all channels
+2025-11-09 21:47:42.518 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 21:47:42.518 +03:00 [DBG] Returning 2 channels
+2025-11-09 21:55:20.353 +03:00 [INF] Application starting up
+2025-11-09 21:55:41.466 +03:00 [INF] Application starting up
+2025-11-09 21:56:23.129 +03:00 [INF] Application starting up
+2025-11-09 21:56:24.365 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-09 21:57:54.613 +03:00 [INF] Application starting up
+2025-11-09 21:57:56.571 +03:00 [WRN] Failed to determine the https port for redirect.
+2025-11-09 21:59:07.971 +03:00 [INF] Application starting up
+2025-11-09 21:59:27.178 +03:00 [VRB] GET /api/channels called
+2025-11-09 21:59:27.187 +03:00 [VRB] Getting all channels
+2025-11-09 21:59:27.191 +03:00 [DBG] Retrieved 0 channels
+2025-11-09 21:59:27.200 +03:00 [DBG] No channels found, returning 204
+2025-11-09 22:00:58.671 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:00:58.672 +03:00 [VRB] Creating channel with name name2 and capacity 100
+2025-11-09 22:00:58.675 +03:00 [INF] Created channel "c3d2de86-4f48-4dff-bbef-80bd7d13c004" with name name2
+2025-11-09 22:00:58.681 +03:00 [DBG] Created channel "c3d2de86-4f48-4dff-bbef-80bd7d13c004", returning 201
+2025-11-09 22:05:22.998 +03:00 [INF] Application starting up
+2025-11-09 22:05:35.681 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:05:35.690 +03:00 [VRB] Getting all channels
+2025-11-09 22:05:35.696 +03:00 [DBG] No channels found
+2025-11-09 22:05:35.702 +03:00 [DBG] No channels found, returning 204
+2025-11-09 22:06:12.519 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:06:12.521 +03:00 [ERR] Invalid command for channel creation: close
+2025-11-09 22:06:19.411 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:06:19.412 +03:00 [VRB] Creating channel with name name2
+2025-11-09 22:06:19.416 +03:00 [INF] Created channel "c547118b-6816-4b6c-873a-3a73685ab901" with name name2 and state active
+2025-11-09 22:06:19.425 +03:00 [INF] Created channel "c547118b-6816-4b6c-873a-3a73685ab901" with state active, returning 204
+2025-11-09 22:06:19.466 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-11-09 22:06:19.552 +03:00 [WRN] The response has already started, the error page middleware will not be executed.
+2025-11-09 22:06:19.572 +03:00 [ERR] Connection id "0HNGVOBNP4S03", Request id "0HNGVOBNP4S03:0000000F": An unhandled exception was thrown by the application.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+2025-11-09 22:07:48.479 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:07:48.482 +03:00 [VRB] Getting all channels
+2025-11-09 22:07:48.484 +03:00 [DBG] Retrieved 1 channels
+2025-11-09 22:07:48.489 +03:00 [DBG] Returning 1 channels
+2025-11-09 22:11:49.099 +03:00 [VRB] PUT /api/channels called with command close
+2025-11-09 22:11:49.103 +03:00 [VRB] Changing channel status with command close
+2025-11-09 22:11:49.104 +03:00 [INF] Channel "c547118b-6816-4b6c-873a-3a73685ab901" closed (was active). Reason: string
+2025-11-09 22:11:49.107 +03:00 [VRB] Getting all channels
+2025-11-09 22:11:49.108 +03:00 [DBG] Retrieved 1 channels
+2025-11-09 22:11:49.111 +03:00 [DBG] Changed channel status, returning 1 channels
+2025-11-09 22:12:23.395 +03:00 [VRB] DELETE /api/channels called with command del
+2025-11-09 22:12:23.397 +03:00 [VRB] Deleting channels with command del
+2025-11-09 22:12:23.397 +03:00 [INF] Deleting 1 CLOSED channels
+2025-11-09 22:12:23.403 +03:00 [VRB] Getting all channels
+2025-11-09 22:12:23.403 +03:00 [DBG] No channels found
+2025-11-09 22:12:23.407 +03:00 [INF] Deleted channels, returning 0 remaining channels
+2025-11-09 22:12:36.771 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:12:36.772 +03:00 [VRB] Getting all channels
+2025-11-09 22:12:36.772 +03:00 [DBG] No channels found
+2025-11-09 22:12:36.775 +03:00 [DBG] No channels found, returning 204
+2025-11-09 22:14:20.680 +03:00 [VRB] GET /api/channels/"3fa85f64-5717-4562-b3fc-2c963f66afa6" called
+2025-11-09 22:14:20.681 +03:00 [VRB] Getting channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:14:20.681 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found
+2025-11-09 22:14:20.692 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found, returning 404
+2025-11-09 22:14:50.051 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:14:50.051 +03:00 [VRB] Creating channel with name name2
+2025-11-09 22:14:50.051 +03:00 [INF] Created channel "32924d9b-1989-4310-8551-15968efdede0" with name name2 and state active
+2025-11-09 22:14:50.058 +03:00 [INF] Created channel "32924d9b-1989-4310-8551-15968efdede0" with state active, returning 204
+2025-11-09 22:14:50.070 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-11-09 22:14:50.096 +03:00 [WRN] The response has already started, the error page middleware will not be executed.
+2025-11-09 22:14:50.106 +03:00 [ERR] Connection id "0HNGVOBNP4S07", Request id "0HNGVOBNP4S07:00000003": An unhandled exception was thrown by the application.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+2025-11-09 22:15:17.834 +03:00 [VRB] POST /api/channels called with name name3
+2025-11-09 22:15:17.837 +03:00 [VRB] Creating channel with name name3
+2025-11-09 22:15:17.837 +03:00 [INF] Created channel "59f6b899-8da5-4f27-9584-3fa286507e53" with name name3 and state closed
+2025-11-09 22:15:17.843 +03:00 [INF] Created channel "59f6b899-8da5-4f27-9584-3fa286507e53" with state closed, returning 204
+2025-11-09 22:15:17.852 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-11-09 22:15:17.878 +03:00 [WRN] The response has already started, the error page middleware will not be executed.
+2025-11-09 22:15:17.887 +03:00 [ERR] Connection id "0HNGVOBNP4S07", Request id "0HNGVOBNP4S07:00000005": An unhandled exception was thrown by the application.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)
+2025-11-09 22:15:33.545 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:15:33.546 +03:00 [VRB] Getting all channels
+2025-11-09 22:15:33.546 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 22:15:33.549 +03:00 [DBG] Returning 2 channels
+2025-11-09 22:15:44.400 +03:00 [VRB] GET /api/channels/"59f6b899-8da5-4f27-9584-3fa286507e53" called
+2025-11-09 22:15:44.401 +03:00 [VRB] Getting channel "59f6b899-8da5-4f27-9584-3fa286507e53"
+2025-11-09 22:15:44.401 +03:00 [DBG] Found channel "59f6b899-8da5-4f27-9584-3fa286507e53"
+2025-11-09 22:15:44.403 +03:00 [DBG] Returning channel "59f6b899-8da5-4f27-9584-3fa286507e53"
+2025-11-09 22:17:12.994 +03:00 [VRB] POST /api/queue called with operation dequeue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:12.997 +03:00 [VRB] Executing queue operation dequeue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:12.997 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:17:13.004 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:17:38.104 +03:00 [VRB] POST /api/queue called with operation enqueue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:38.104 +03:00 [VRB] Executing queue operation enqueue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:38.104 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:17:38.112 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:17:49.075 +03:00 [VRB] POST /api/queue called with operation enqueue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:49.075 +03:00 [VRB] Executing queue operation enqueue on channel "3fa85f64-5717-4562-b3fc-2c963f66afa6"
+2025-11-09 22:17:49.075 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:17:49.090 +03:00 [ERR] Channel "3fa85f64-5717-4562-b3fc-2c963f66afa6" not found for queue operation
+2025-11-09 22:22:36.061 +03:00 [INF] Application starting up
+2025-11-09 22:22:46.419 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:22:46.426 +03:00 [VRB] Getting all channels
+2025-11-09 22:22:46.429 +03:00 [DBG] No channels found
+2025-11-09 22:22:46.432 +03:00 [DBG] No channels found, returning 204
+2025-11-09 22:23:06.556 +03:00 [VRB] POST /api/channels called with name string
+2025-11-09 22:23:06.558 +03:00 [ERR] Invalid command for channel creation: string
+2025-11-09 22:23:40.250 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:23:40.253 +03:00 [ERR] Invalid state for channel creation: active
+2025-11-09 22:23:52.335 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:23:52.335 +03:00 [ERR] Invalid state for channel creation: actived
+2025-11-09 22:24:05.153 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:24:05.153 +03:00 [ERR] Invalid state for channel creation: active
+2025-11-09 22:24:15.302 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:24:15.303 +03:00 [VRB] Creating channel with name name2 and state ACTIVE
+2025-11-09 22:24:15.306 +03:00 [INF] Created channel "8508ce1b-2e99-4816-a7b3-e64d68f74339" with name name2 and state ACTIVE
+2025-11-09 22:24:15.312 +03:00 [INF] Created ACTIVE channel "8508ce1b-2e99-4816-a7b3-e64d68f74339", returning 201
+2025-11-09 22:24:27.599 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:24:27.604 +03:00 [VRB] Creating channel with name name2 and state CLOSED
+2025-11-09 22:24:27.605 +03:00 [INF] Created channel "d1b974c4-ff9b-4866-ab82-0abba3776fc9" with name name2 and state CLOSED
+2025-11-09 22:24:27.609 +03:00 [INF] Created CLOSED channel "d1b974c4-ff9b-4866-ab82-0abba3776fc9", returning 204
+2025-11-09 22:24:36.693 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:24:36.693 +03:00 [VRB] Getting all channels
+2025-11-09 22:24:36.694 +03:00 [DBG] Retrieved 2 channels
+2025-11-09 22:24:36.698 +03:00 [DBG] Returning 2 channels
+2025-11-09 22:25:59.448 +03:00 [INF] Application starting up
+2025-11-09 22:26:18.367 +03:00 [VRB] GET /api/channels called
+2025-11-09 22:26:18.373 +03:00 [VRB] Getting all channels
+2025-11-09 22:26:18.376 +03:00 [DBG] No channels found
+2025-11-09 22:26:18.380 +03:00 [DBG] No channels found, returning 204
+2025-11-09 22:26:33.729 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:26:33.731 +03:00 [ERR] Invalid command for channel creation: close
+2025-11-09 22:26:42.661 +03:00 [VRB] POST /api/channels called with name name2
+2025-11-09 22:26:42.662 +03:00 [VRB] Creating channel with name name2
+2025-11-09 22:26:42.666 +03:00 [INF] Created channel "b527048d-0ec7-4e33-9785-549de3bc0ae8" with name name2 and state active
+2025-11-09 22:26:42.674 +03:00 [INF] Created channel "b527048d-0ec7-4e33-9785-549de3bc0ae8" with state active, returning 204
+2025-11-09 22:26:42.702 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2025-11-09 22:26:42.778 +03:00 [WRN] The response has already started, the error page middleware will not be executed.
+2025-11-09 22:26:42.788 +03:00 [ERR] Connection id "0HNGVON8BIDN9", Request id "0HNGVON8BIDN9:00000003": An unhandled exception was thrown by the application.
+System.InvalidOperationException: Writing to the response body is invalid for responses with status code 204.
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.FirstWriteAsyncInternal(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.WritePipeAsync(ReadOnlyMemory`1 data, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpResponseStream.WriteAsync(ReadOnlyMemory`1 source, CancellationToken cancellationToken)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at System.Text.Json.Serialization.Metadata.JsonTypeInfo`1.SerializeAsync(Stream utf8Json, T rootValue, CancellationToken cancellationToken, Object rootValueBoxed)
+   at Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter.WriteResponseBodyAsync(OutputFormatterWriteContext context, Encoding selectedEncoding)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResultFilterAsync>g__Awaited|30_0[TFilter,TFilterAsync](ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResultExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.ResultNext[TFilter,TFilterAsync](State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeResultFilters()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+   at Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware.InvokeAsync(HttpContext context)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Http.HttpProtocol.ProcessRequests[TContext](IHttpApplication`1 application)

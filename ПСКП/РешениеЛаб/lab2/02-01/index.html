@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>лаба2</title>
+</head>
+<body>
+    <h1>Borisov Nikita Andreevich</h1>
+    <h2>IT-9 </h2>
+    <h2>3 COURSE</h2>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02-05</title>
+</head>
+<body>
+    <h1>ФИО: </h1>
+    <h2 id="fio"></h2>
+    <script>
+        let input = document.getElementById("fio");
+        fetch('/api/name')  // глобальная функция JavaSqrip(тот же XMLHTTPRequest, только работает на промисах)
+                            // результатом fetch - тоже является промис,
+                            // как только промисс переходит в fullfield, вызывается первый .then и тд
+            .then(response => { // результатом .then является промис
+                                // промис имеет три состояния (pending, fullfield, reject)
+                                // промисы решают проблему callback hell, когда вызывается очень много
+                                // вложенных колебков
+
+                 if (!response.ok) {
+                    throw new Error('Ошибка HTTP: ' + response.status + ' ' + response.statusText);
+                }
+
+                return response.text();})
+
+                .then(responseText => { console.log(responseText); input.innerHTML = responseText })
+
+                .catch(error => {
+                    console.error("Произошла ошибка при запросе:", error.message);
+                    input.textContent = 'Ошибка загрузки данных. ' + error.message;
+                    input.classList.add('error');
+                });
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <title>02-06</title> 
+</head>
+<body>
+    <h1>ФИО: </h1>
+    <h2 id="fio"></h2>
+    <script>
+        let input = document.getElementById("fio");
+
+// jQuery - библиотека JavaScript
+// ajax - методология при использовании которой веб-приложение запрашивает                        передаёт с помощью XMLHTTPRequest и fetch
+// данные с сервера с помощью ассинхронных запросов, обновляя страницу динамически
+// AJAX использует два метода работы с веб-страницей: изменение Web-страницы не перезагружая 
+// её, и динамическое обращение к серверу.
+        $.ajax({ //Asynchronous Javascript and XML
+            method: 'GET',
+            url: "http://localhost:5000/api/name",
+            success: (data) => {
+                $('#fio').html(data);
+            },
+            error: (err) => {
+                console.error("Error:", err);
+            }
+        });
+    </script>
+</body>
+</html> -->
+
+
+<!-- что является подпиской на респонс 
+
+как бразуер понимает как интерпретировать информацию на странице
+
+что такое аякс
+
+что такое фетч
+
+что такое XHR
+
+сколько раз вызывается функция обратного вызова
+
+5 раз оно должно вызываться при каждом изменении ReadyState, может вызываться ReadyState=3 несколько раз, как раз таки из-за пакетов -->

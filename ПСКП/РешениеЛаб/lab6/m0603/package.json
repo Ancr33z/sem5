@@ -1,0 +1,14 @@
+{
+  "name": "m0603-kuzmich",
+  "version": "1.0.0",
+  "main": "m0603.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "nodemailer": "^7.0.11"
+  }
+}

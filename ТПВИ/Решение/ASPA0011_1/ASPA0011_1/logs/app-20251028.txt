@@ -1,0 +1,29 @@
+2025-10-28 07:46:05.320 +03:00 [INF] Application starting up
+2025-10-28 07:47:32.433 +03:00 [VRB] GET /api/channels called
+2025-10-28 07:47:32.437 +03:00 [VRB] Getting all channels
+2025-10-28 07:47:32.439 +03:00 [DBG] Retrieved 0 channels
+2025-10-28 07:47:32.445 +03:00 [DBG] No channels found, returning 204
+2025-10-28 07:47:50.702 +03:00 [VRB] GET /api/channels called
+2025-10-28 07:47:50.703 +03:00 [VRB] Getting all channels
+2025-10-28 07:47:50.703 +03:00 [DBG] Retrieved 0 channels
+2025-10-28 07:47:50.711 +03:00 [DBG] No channels found, returning 204
+2025-10-28 07:48:03.940 +03:00 [VRB] GET /api/channels called
+2025-10-28 07:48:03.940 +03:00 [VRB] Getting all channels
+2025-10-28 07:48:03.940 +03:00 [DBG] Retrieved 0 channels
+2025-10-28 07:48:03.945 +03:00 [DBG] No channels found, returning 204
+2025-10-28 07:48:12.669 +03:00 [VRB] POST /api/channels called with name Channel52
+2025-10-28 07:48:12.670 +03:00 [VRB] Creating channel with name Channel52 and capacity 2
+2025-10-28 07:48:12.672 +03:00 [INF] Created channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859" with name Channel52
+2025-10-28 07:48:12.678 +03:00 [DBG] Created channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859", returning 201
+2025-10-28 07:48:28.504 +03:00 [VRB] GET /api/channels called
+2025-10-28 07:48:28.505 +03:00 [VRB] Getting all channels
+2025-10-28 07:48:28.506 +03:00 [DBG] Retrieved 1 channels
+2025-10-28 07:48:28.512 +03:00 [DBG] Returning 1 channels
+2025-10-28 07:51:28.057 +03:00 [VRB] POST /api/queue called with operation Enqueue on channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:51:28.060 +03:00 [VRB] Executing queue operation Enqueue on channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:51:28.062 +03:00 [DBG] Enqueued data to channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:51:28.068 +03:00 [DBG] Queue operation Enqueue completed successfully
+2025-10-28 07:52:05.189 +03:00 [VRB] POST /api/queue called with operation peek on channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:52:05.192 +03:00 [VRB] Executing queue operation peek on channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:52:05.200 +03:00 [DBG] Peeked data from channel "5405040b-aa1e-4fcf-8fe4-4c96ce7ad859"
+2025-10-28 07:52:05.208 +03:00 [DBG] Queue operation peek completed successfully

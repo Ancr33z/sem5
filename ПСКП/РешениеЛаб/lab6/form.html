@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Отправка Email</title>
+</head>
+<body>
+    <h1>Отправка Email</h1>
+    <form method="POST" action="/">
+        <label for="sender">Отправитель:</label><br>
+        <input type="email" id="sender" name="sender" required><br><br>
+
+        <label for="recipient">Получатель:</label><br>
+        <input type="email" id="recipient" name="recipient" required><br><br>
+
+        <label for="message">Сообщение:</label><br>
+        <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+        <input type="submit" value="Отправить">
+    </form>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>lab4_5</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <OutputType>WinExe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="2-2-burger-free-download-png2(1).png" />
+    <None Remove="Account.jpg" />
+    <None Remove="Bascket.jpeg" />
+    <None Remove="hamburger-g202d339d8_19201.png" />
+    <None Remove="icons8-mastercard-credit-card-50.png" />
+    <None Remove="icons8-paypal-48.png" />
+    <None Remove="icons8-деньги-80.png" />
+    <None Remove="icons8-длинная-стрелка-влево-96.png" />
+    <None Remove="icons8-добавить-100.png" />
+    <None Remove="icons8-кредитная-карта-mastercard-50.png" />
+    <None Remove="icons8-лицевая-сторона-банковской-карты-64.png" />
+    <None Remove="icons8-удалить-50.png" />
+    <None Remove="Image1.png" />
+    <None Remove="pngfind1(1).png" />
+    <None Remove="Views\.png" />
+    <None Remove="Views\AboutPhoto.png" />
+    <None Remove="Views\burgerAbout.png" />
+    <None Remove="Views\Cheif.png" />
+    <None Remove="Views\Cutlery.png" />
+    <None Remove="Views\EatAndDrink.png" />
+    <None Remove="Views\hamburger-g202d339d8_19201.png" />
+    <None Remove="Views\icons8-лицевая-сторона-банковской-карты-64.png" />
+    <None Remove="Views\icons8-стрелка-вперед-100.png" />
+    <None Remove="Views\icons8-удалить-50.png" />
+    <None Remove="Views\karandash.png" />
+    <None Remove="Views\Pizza.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Views\karandash.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Page Include="App.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="Npgsql" Version="6.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="2-2-burger-free-download-png2%281%29.png" />
+    <Resource Include="Views\account.jpg" />
+    <Resource Include="Bascket.jpeg" />
+    <Resource Include="hamburger-g202d339d8_19201.png" />
+    <Resource Include="icons8-mastercard-credit-card-50.png" />
+    <Resource Include="icons8-paypal-48.png" />
+    <Resource Include="icons8-деньги-80.png" />
+    <Resource Include="icons8-длинная-стрелка-влево-96.png" />
+    <Resource Include="icons8-добавить-100.png" />
+    <Resource Include="icons8-кредитная-карта-mastercard-50.png" />
+    <Resource Include="icons8-лицевая-сторона-банковской-карты-64.png" />
+    <Resource Include="icons8-удалить-50.png" />
+    <Resource Include="Image1.png" />
+    <Resource Include="pngfind1%281%29.png" />
+    <Resource Include="Views\.png" />
+    <Resource Include="Views\AboutPhoto.png" />
+    <Resource Include="Views\burgerAbout.png" />
+    <Resource Include="Views\Cheif.png" />
+    <Resource Include="Views\Cutlery.png" />
+    <Resource Include="Views\EatAndDrink.png" />
+    <Resource Include="Views\hamburger-g202d339d8_19201.png" />
+    <Resource Include="Views\icons8-лицевая-сторона-банковской-карты-64.png" />
+    <Resource Include="Views\icons8-стрелка-вперед-100.png" />
+    <Resource Include="Views\icons8-удалить-50.png" />
+    <Resource Include="Views\Pizza.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Views\SignPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,173 @@
+Process: Lab-08a.exe
+PID: 19564
+
+Type         Size              Committed  Private  Total WS  Private WS  Shareable WS  Shared WS  Locked WS  Blocks  Largest           
+Total        4 246 388         12 292     744      4 572     640         3 932         3 932                 87      
+Free         137 434 707 200                                                                                 14      135 269 033 152
+Heap         1 868             308        244      248       244         4             4                     5       1 024
+Image        10 400            10 360     260      3 300     180         3 120         3 120                 51      4 040
+Managed Heap                                                                                                         
+Mapped File  1 140             1 140               596                   596           596                   7       844
+Page Table   180               180        180      180       180                                                     
+Private Data 4 229 268         32         32       28        20          8             8                     9       4 194 432
+Shareable    1 252             244                 204                   204           204                   12      1 024
+Stack        1 024             28         28       16        16                                              3       1 024
+Unusable     1 256                                                                                                   60
+
+Address            Type                  Size          Committed  Private  Total WS  Private WS  Shareable WS  Shared WS  Locked WS  Blocks  Protection              Details                                           
+000000007FFE0000   Private Data          4             4          4        4                     4             4                     1       Read                    
+  000000007FFE0000 Private Data          4             4          4        4                     4             4                             Read                    Thread Environment Block
+000000007FFE1000   Private Data          4             4          4        4                     4             4                     1       Read                    
+  000000007FFE1000 Private Data          4             4          4        4                     4             4                             Read                    Thread Environment Block
+0000008989020000   Thread Stack          1 024         28         28       16        16                                              3       Read/Write/Guard        Thread ID: 22784
+  0000008989020000 Thread Stack          996                                                                                                 Reserved                
+  0000008989119000 Thread Stack          12            12         12                                                                         Read/Write/Guard        
+  000000898911C000 Thread Stack          16            16         16       16        16                                                      Read/Write              
+0000008989200000   Private Data          2 048         12         12       12        12                                              3       Read/Write              Thread Environment Block
+  0000008989200000 Private Data          640                                                                                                 Reserved                Thread Environment Block
+  00000089892A0000 Private Data          12            12         12       12        12                                                      Read/Write              Thread Environment Block ID: 22784
+  00000089892A3000 Private Data          1 396                                                                                               Reserved                Thread Environment Block
+000001F9CA7E0000   Shareable             8             4                   4                     4             4                     2       Read/Write              
+  000001F9CA7E0000 Shareable             4             4                   4                     4             4                             Read/Write              
+  000001F9CA7E1000 Shareable             4                                                                                                   Reserved                
+000001F9CA7F0000   Heap (Shareable)      64            64                  4                     4             4                     1       Read/Write              Heap ID: 2 [COMPATABILITY]
+  000001F9CA7F0000 Heap (Shareable)      64            64                  4                     4             4                             Read/Write              Heap ID: 0 (Default) [COMPATABILITY]
+000001F9CA800000   Shareable             128           128                 120                   120           120                   1       Read                    
+  000001F9CA800000 Shareable             128           128                 120                   120           120                           Read                    
+000001F9CA820000   Shareable             16            16                  8                     8             8                     1       Read                    
+  000001F9CA820000 Shareable             16            16                  8                     8             8                             Read                    
+000001F9CA830000   Shareable             4             4                   4                     4             4                     1       Read                    
+  000001F9CA830000 Shareable             4             4                   4                     4             4                             Read                    
+000001F9CA840000   Private Data          8             8          8        8         8                                               1       Read/Write              
+  000001F9CA840000 Private Data          8             8          8        8         8                                                       Read/Write              Thread Environment Block
+000001F9CA850000   Mapped File           68            68                  4                     4             4                     1       Read                    C:\Windows\System32\C_1251.NLS
+  000001F9CA850000 Mapped File           68            68                  4                     4             4                             Read                    
+000001F9CA870000   Mapped File           68            68                  4                     4             4                     1       Read                    C:\Windows\System32\C_866.NLS
+  000001F9CA870000 Mapped File           68            68                  4                     4             4                             Read                    
+000001F9CA890000   Mapped File           12            12                  4                     4             4                     1       Read                    C:\Windows\System32\l_intl.nls
+  000001F9CA890000 Mapped File           12            12                  4                     4             4                             Read                    
+000001F9CA8A0000   Shareable             28            28                  24                    24            24                    1       Read                    
+  000001F9CA8A0000 Shareable             28            28                  24                    24            24                            Read                    
+000001F9CA8B0000   Shareable             28            28                  24                    24            24                    1       Read                    
+  000001F9CA8B0000 Shareable             28            28                  24                    24            24                            Read                    
+000001F9CA8C0000   Shareable             4             4                   4                     4             4                     1       Read                    
+  000001F9CA8C0000 Shareable             4             4                   4                     4             4                             Read                    
+000001F9CA8D0000   Shareable             8             8                   8                     8             8                     1       Read                    
+  000001F9CA8D0000 Shareable             8             8                   8                     8             8                             Read                    
+000001F9CA8E0000   Mapped File           12            12                  12                    12            12                    1       Read                    C:\Windows\System32\l_intl.nls
+  000001F9CA8E0000 Mapped File           12            12                  12                    12            12                            Read                    
+000001F9CA8F0000   Mapped File           68            68                  8                     8             8                     1       Read                    C:\Windows\System32\C_1251.NLS
+  000001F9CA8F0000 Mapped File           68            68                  8                     8             8                             Read                    
+000001F9CA910000   Mapped File           68            68                  4                     4             4                     1       Read                    C:\Windows\System32\C_866.NLS
+  000001F9CA910000 Mapped File           68            68                  4                     4             4                             Read                    
+000001F9CA990000   Heap (Private Data)   1 024         236        236      236       236                                             2       Read/Write              Heap ID: 1 [LOW FRAGMENTATION]
+  000001F9CA990000 Heap (Private Data)   236           236        236      236       236                                                     Read/Write              Heap ID: 0 (Default) [COMPATABILITY]
+  000001F9CA9CB000 Heap (Private Data)   788                                                                                                 Reserved                Heap ID: 0 (Default) [COMPATABILITY]
+000001F9CAA90000   Heap (Private Data)   780           8          8        8         8                                               2       Read/Write              Heap ID: 1 [LOW FRAGMENTATION]
+  000001F9CAA90000 Heap (Private Data)   8             8          8        8         8                                                       Read/Write              Heap ID: 0 (Default) [COMPATABILITY]
+  000001F9CAA92000 Heap (Private Data)   772                                                                                                 Reserved                Heap ID: 0 (Default) [COMPATABILITY]
+000001F9CAB60000   Mapped File           844           844                 560                   560           560                   1       Read                    C:\Windows\System32\locale.nls
+  000001F9CAB60000 Mapped File           844           844                 560                   560           560                           Read                    
+00007FF471570000   Shareable             1 024         20                  8                     8             8                     2       Read                    
+  00007FF471570000 Shareable             20            20                  8                     8             8                             Read                    
+  00007FF471575000 Shareable             1 004                                                                                               Reserved                
+00007FF471670000   Private Data          4 194 432                                                                                   1       Reserved                
+  00007FF471670000 Private Data          4 194 432                                                                                           Reserved                Thread Environment Block
+00007FF571690000   Private Data          32 772        4          4                                                                  2       Read/Write              
+  00007FF571690000 Private Data          32 768                                                                                              Reserved                Thread Environment Block
+  00007FF573690000 Private Data          4             4          4                                                                          Read/Write              Thread Environment Block
+00007FF5736A0000   Shareable             4             4                                                                             1       Read                    
+  00007FF5736A0000 Shareable             4             4                                                                                     Read                    
+00007FF627570000   Image (ASLR)          156           156        72       60        8           52            52                    8       Execute/Copy on Write   C:\Users\User-43b1a8df\lab8\x64\Debug\Lab-08a.exe
+  00007FF627570000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FF627571000 Image (ASLR)          64            64         64                                                                         Execute/Copy on Write   .textbss
+  00007FF627581000 Image (ASLR)          36            36                  24                    24            24                            Execute/Read            .text
+  00007FF62758A000 Image (ASLR)          16            16                  12                    12            12                            Read                    .rdata
+  00007FF62758E000 Image (ASLR)          4             4          4        4         4                                                       Read/Write              .data
+  00007FF62758F000 Image (ASLR)          12            12                                                                                    Read                    .pdata
+  00007FF627592000 Image (ASLR)          4             4          4        4         4                                                       Read                    .idata
+  00007FF627593000 Image (ASLR)          4             4          4        4                     4             4                             Copy on write           .msvcjmc
+  00007FF627594000 Image (ASLR)          4             4                   4                     4             4                             Read                    .00cfg
+  00007FF627595000 Image (ASLR)          4             4                   4                     4             4                             Read                    .rsrc
+  00007FF627596000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+00007FFD483C0000   Image (ASLR)          2 076         2 068      12       688       20          668           668                   7       Execute/Read            C:\Windows\System32\ucrtbased.dll
+  00007FFD483C0000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD483C1000 Image (ASLR)          1 548         1 548               488                   488           488                           Execute/Read            .text
+  00007FFD48544000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            fothk
+  00007FFD48545000 Image (ASLR)          408           408        4        120       4           116           116                           Read                    .rdata
+  00007FFD485AB000 Image (ASLR)          12            12         12       12        12                                                      Read/Write              .data
+  00007FFD485AE000 Image (ASLR)          76            76                  48                    48            48                            Read                    .pdata
+  00007FFD485C1000 Image (ASLR)          4             4          4        4         4                                                       Read                    .fptable
+  00007FFD485C2000 Image (ASLR)          4             4                   4                     4             4                             Read                    .rsrc
+  00007FFD485C3000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+  00007FFD485C4000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            
+  00007FFD485C5000 Image (ASLR)          8                                                                                                   Reserved                
+00007FFD48780000   Image (ASLR)          192           192        4        60        8           52            52                    5       Execute/Read            C:\Windows\System32\vcruntime140d.dll
+  00007FFD48780000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD48781000 Image (ASLR)          136           136                 20                    20            20                            Execute/Read            .text
+  00007FFD487A3000 Image (ASLR)          4             4                                                                                     Execute/Read            fothk
+  00007FFD487A4000 Image (ASLR)          24            24         4        20        4           16            16                            Read                    .rdata
+  00007FFD487AA000 Image (ASLR)          4             4          4        4         4                                                       Read/Write              .data
+  00007FFD487AB000 Image (ASLR)          8             8                   8                     8             8                             Read                    .pdata
+  00007FFD487AD000 Image (ASLR)          4             4                                                                                     Read                    _RDATA
+  00007FFD487AE000 Image (ASLR)          4             4                   4                     4             4                             Read                    .rsrc
+  00007FFD487AF000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+00007FFD6FDF0000   Image (ASLR)          648           640        8        316       16          300           300                   7       Execute/Read            C:\Windows\System32\apphelp.dll
+  00007FFD6FDF0000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD6FDF1000 Image (ASLR)          356           356                 196                   196           196                           Execute/Read            .text
+  00007FFD6FE4A000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            fothk
+  00007FFD6FE4B000 Image (ASLR)          152           152        4        80        4           76            76                            Read                    .rdata
+  00007FFD6FE71000 Image (ASLR)          8             8          8        8         8                                                       Read/Write              .data
+  00007FFD6FE73000 Image (ASLR)          12            12                  12                    12            12                            Read                    .pdata
+  00007FFD6FE76000 Image (ASLR)          4             4          4        4         4                                                       Read                    .didat
+  00007FFD6FE77000 Image (ASLR)          92            92                  4                     4             4                             Read                    .rsrc
+  00007FFD6FE8E000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+  00007FFD6FE8F000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            
+  00007FFD6FE90000 Image (ASLR)          8                                                                                                   Reserved                
+00007FFD73540000   Image (ASLR)          4 040         4 032      44       720       48          672           672                   10      Execute/Read            C:\Windows\System32\KernelBase.dll
+  00007FFD73540000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD73541000 Image (ASLR)          1 680         1 680               436                   436           436                           Execute/Read            .text
+  00007FFD736E5000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            fothk
+  00007FFD736E6000 Image (ASLR)          1 984         1 984      12       208       12          196           196                           Read                    .rdata
+  00007FFD738D6000 Image (ASLR)          16            16         16       16        16                                                      Read/Write              .data
+  00007FFD738DA000 Image (ASLR)          4             4          4                                                                          Copy on write           .data
+  00007FFD738DB000 Image (ASLR)          16            16         16       16        16                                                      Read/Write              .data
+  00007FFD738DF000 Image (ASLR)          8             8          8                                                                          Copy on write           .data
+  00007FFD738E1000 Image (ASLR)          76            76                  28                    28            28                            Read                    .pdata
+  00007FFD738F4000 Image (ASLR)          4             4          4        4         4                                                       Read                    .didat
+  00007FFD738F5000 Image (ASLR)          4             4                                                                                     Read                    .rsrc
+  00007FFD738F6000 Image (ASLR)          228           228                                                                                   Read                    .reloc
+  00007FFD7392F000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            
+  00007FFD73930000 Image (ASLR)          8                                                                                                   Reserved                
+00007FFD75100000   Image (ASLR)          816           808        8        232       28          204           204                   7       Execute/Read            C:\Windows\System32\kernel32.dll
+  00007FFD75100000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD75101000 Image (ASLR)          532           532                 60                    60            60                            Execute/Read            .text
+  00007FFD75186000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            fothk
+  00007FFD75187000 Image (ASLR)          224           224        16       148       16          132           132                           Read                    .rdata
+  00007FFD751BF000 Image (ASLR)          8             8          8        8         8                                                       Read/Write              .data
+  00007FFD751C1000 Image (ASLR)          20            20                                                                                    Read                    .pdata
+  00007FFD751C6000 Image (ASLR)          4             4          4        4         4                                                       Read                    .didat
+  00007FFD751C7000 Image (ASLR)          4             4                                                                                     Read                    .rsrc
+  00007FFD751C8000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+  00007FFD751C9000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            
+  00007FFD751CA000 Image (ASLR)          8                                                                                                   Reserved                
+00007FFD75DA0000   Image (ASLR)          2 472         2 464      36       1 224     52          1 172         1 172                 7       Execute/Read            C:\Windows\System32\ntdll.dll
+  00007FFD75DA0000 Image (ASLR)          4             4                   4                     4             4                             Read                    Header
+  00007FFD75DA1000 Image (ASLR)          1 452         1 452               904                   904           904                           Execute/Read            .text
+  00007FFD75F0C000 Image (ASLR)          4             4                                                                                     Execute/Read            SCPCFG
+  00007FFD75F0D000 Image (ASLR)          4             4                                                                                     Execute/Read            SCPCFGFP
+  00007FFD75F0E000 Image (ASLR)          4             4                                                                                     Execute/Read            SCPCFGNP
+  00007FFD75F0F000 Image (ASLR)          4             4                                                                                     Execute/Read            SCPCFGES
+  00007FFD75F10000 Image (ASLR)          4             4                                                                                     Execute/Read            RT
+  00007FFD75F11000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            PAGE
+  00007FFD75F12000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            fothk
+  00007FFD75F13000 Image (ASLR)          356           356                 192                   192           192                           Read                    .rdata
+  00007FFD75F6C000 Image (ASLR)          36            36         36       36        36                                                      Read/Write              .data
+  00007FFD75F75000 Image (ASLR)          68            68                  60                    60            60                            Read                    .pdata
+  00007FFD75F86000 Image (ASLR)          16            16         16       16        16                                                      Read                    .mrdata
+  00007FFD75F8A000 Image (ASLR)          4             4                                                                                     Read                    .00cfg
+  00007FFD75F8B000 Image (ASLR)          492           492                                                                                   Read                    .rsrc
+  00007FFD76006000 Image (ASLR)          4             4                                                                                     Read                    .reloc
+  00007FFD76007000 Image (ASLR)          4             4                   4                     4             4                             Execute/Read            
+  00007FFD76008000 Image (ASLR)          8                                                                                                   Reserved                
+

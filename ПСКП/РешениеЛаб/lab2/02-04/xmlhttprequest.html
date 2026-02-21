@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02-04</title>
+</head>
+<body>
+    <h1>ФИО: </h1>
+    <h2 id="fio"></h2>
+    <script>
+        
+        var xhr = new XMLHttpRequest();
+        xhr.open('GET', 'http://localhost:5000/api/name', true);
+
+        let input = document.getElementById("fio");
+
+        xhr.onreadystatechange = function() { 
+            if (xhr.readyState === 4 && xhr.status === 200) {
+                document.getElementById("fio").textContent = xhr.responseText;
+                console.log(response);
+            } else {
+                console.log("Ответ сервера: " + xhr.statusText);
+            }
+        };
+
+        xhr.send();
+        
+    </script>
+</body>
+</html> 

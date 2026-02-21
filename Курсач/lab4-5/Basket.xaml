@@ -1,0 +1,83 @@
+﻿<Page x:Class="lab4_5.Basket"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab4_5"
+        mc:Ignorable="d"
+        Title="Basket"  Background="White"  >
+    <Viewbox Stretch="Uniform" Width="518">
+        <Grid Background="White" Height="924">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="35*"/>
+                <ColumnDefinition Width="461*"/>
+            </Grid.ColumnDefinitions>
+            <Grid Margin="10,0,10,10" Grid.ColumnSpan="2">
+                <DataGrid x:Name="CartDataGrid" ItemsSource="{Binding CartItems}" AutoGenerateColumns="False" Margin="0,85,0,383"  IsReadOnly="True"
+                    CanUserAddRows="False"
+              CanUserDeleteRows="False"
+                    CanUserReorderColumns="False"
+              CanUserResizeColumns="False"
+>
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Название" Binding="{Binding Item.Name}" />
+                        <DataGridTextColumn Header="Цена за ед." Binding="{Binding Item.Price}" />
+                        <DataGridTextColumn Header="Кол-во" Binding="{Binding Quantity}" />
+                        <DataGridTextColumn Header="Итого" 
+                                     Binding="{Binding TotalPrice, StringFormat=N2}" />
+                        <DataGridTemplateColumn Header="Действия">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" >
+                                        <Button Content="–"
+                                                Padding="0"
+                        Click="Decrease_Click"
+                        CommandParameter="{Binding Item}"
+                        Width="20"/>
+                                        <Button Content="+"
+                                                Padding="0"
+                        Click="Increase_Click"
+                        CommandParameter="{Binding Item}"
+                        Width="25"/>
+                                        <Button Content="✕"
+                                                Padding="0"
+                        Click="Remove_Click"
+                        CommandParameter="{Binding}"
+                        Width="25"/>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <TextBlock Text="{Binding TotalSum, StringFormat=Total: {0:N2}}"
+                   HorizontalAlignment="Center" Margin="0,579,0,296" RenderTransformOrigin="0.5,0.5" Width="472">
+                    <TextBlock.RenderTransform>
+                        <TransformGroup>
+                            <ScaleTransform ScaleX="1"/>
+                            <SkewTransform/>
+                            <RotateTransform/>
+                            <TranslateTransform/>
+                        </TransformGroup>
+                    </TextBlock.RenderTransform>
+                </TextBlock>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,623,0,174" Width="472">
+                    <Label Content="Promocode:" Width="99" Height="41"  />
+                    <TextBox x:Name="PromoCodeTextBox" Width="200" Height="25"  />
+                    <Button Content="Применить" Width="100" Margin="10,0,0,0" Click="ApplyPromoCode_Click" Height="27" Padding="0,0,0,0" />
+                </StackPanel>
+                <Button HorizontalAlignment="Center" Padding="0" Margin="0,787,0,0" VerticalAlignment="Top" Height="40" Width="178" BorderBrush="#FF8CEE65" Background="#FFEDFCE6" Click="Button_Click" Template="{DynamicResource ButtonRadius20}">
+                    <TextBlock Text="To the payment"/>
+                </Button>
+                <TextBlock HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" Text="Confirmation" VerticalAlignment="Top" FontSize="36" Height="47"/>
+                <Button Margin="18,10,411,856" BorderBrush="{x:Null}" Click="Button_Click_1" Template="{DynamicResource HomeHeaderLinks}">
+                    <Button.Background>
+                        <ImageBrush ImageSource="/icons8-длинная-стрелка-влево-96.png" Stretch="UniformToFill"/>
+                    </Button.Background>
+
+                </Button>
+            </Grid>
+        </Grid>
+    </Viewbox>
+</Page>

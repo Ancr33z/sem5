@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>03-02 Client</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>Результаты запросов</h1>
+    <div id="results"></div>
+    
+<script>
+    const resultsDiv = document.getElementById('results');
+
+    const startTime = Date.now();
+
+    function runFetchCycle(x) {
+        if (x > 20) {
+            const endTime = Date.now();
+            const totalDuration = endTime - startTime;
+            console.log(`Общая продолжительность всего цикла запросов: ${totalDuration} мс`);
+            return;
+        }
+        
+        fetch(`/fact?k=${x}`)
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(response.status);
+                }
+                return response.json(); 
+            })
+            .then(data => {
+                const t = Date.now() - startTime; 
+                const output = `${x}. Результат: ${t}-${data.k}/${data.fact}<br>`;
+                resultsDiv.innerHTML += output;
+            })
+            .catch(error => {
+                resultsDiv.innerHTML += `${x}. Ошибка для k=${x}: ${error.message}<br>`;
+            })
+            .finally(() => {
+                runFetchCycle(x + 1); 
+            });
+    }
+    
+    resultsDiv.innerHTML = '';
+    runFetchCycle(1);
+
+</script>
+</body>
+</html>

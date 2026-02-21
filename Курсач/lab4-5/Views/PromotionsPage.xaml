@@ -1,0 +1,35 @@
+﻿<Page x:Class="lab4_5.Views.PromotionsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="PromotionsPage" Background="White">
+    <Viewbox Stretch="Uniform">
+        <Grid Height="424">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="321*"/>
+                <ColumnDefinition Width="335*"/>
+            </Grid.ColumnDefinitions>
+            <DataGrid x:Name="PromotionsDataGrid" AutoGenerateColumns="False" IsReadOnly="True" RenderTransformOrigin="0.475,0.465" Grid.ColumnSpan="2" Margin="0,0,0,78" >
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Промокод" Binding="{Binding PromoCode}" Width="100"/>
+                    <DataGridTextColumn Header="Описание" Binding="{Binding Description}" Width="200"/>
+                    <DataGridTextColumn Header="Тип скидки" Binding="{Binding DiscountType}" Width="100"/>
+                    <DataGridTextColumn Header="Значение скидки" Binding="{Binding DiscountValue}" Width="100"/>
+                    <DataGridTextColumn Header="Спец. предложение" Binding="{Binding SpecialApplication}" Width="200"/>
+                    <DataGridTextColumn Header="Действует с" Binding="{Binding ValidFrom}" Width="120"/>
+                    <DataGridTextColumn Header="Действует до" Binding="{Binding ValidTo}" Width="120"/>
+                    <DataGridTextColumn Header="Лимит использ." Binding="{Binding UsageLimit}" Width="100"/>
+                    <DataGridTextColumn Header="Мин. сумма" Binding="{Binding MinOrderAmount}" Width="100"/>
+                    <DataGridCheckBoxColumn Header="Активна" Binding="{Binding Active}" Width="70"/>
+                    <DataGridTemplateColumn Header="Действия" Width="100">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Content="Изменить" Click="EditPromotion_Click" Tag="{Binding}" />
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+            <Button Grid.Column="1" Content="Back" HorizontalAlignment="Left" Height="34" Margin="1142,367,0,0" VerticalAlignment="Top" Width="92" Padding="0,0,0,0" Click="Button_Click"/>
+        </Grid>
+    </Viewbox>
+</Page>
